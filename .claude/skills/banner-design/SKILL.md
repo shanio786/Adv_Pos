@@ -23,6 +23,8 @@ Design banners across social, ads, web, and print formats. Generates multiple ar
 
 ## Prerequisites
 
+**Not bundled here:** Steps that call `.claude/skills/ai-artist/`, `.claude/skills/ai-multimodal/` or `.claude/skills/chrome-devtools/` (and the `.claude/skills/.venv/` interpreter) need skills that this bundle does not ship. Install those separately, or use the sizing and art-direction guidance in `references/banner-sizes-and-styles.md`, which works on its own.
+
 **Python:** This skill uses Python scripts. On Windows, use `python` instead of `python3` (e.g., `python scripts/search.py` instead of `python3 scripts/search.py`).
 
 ## Workflow
